@@ -2,7 +2,7 @@
 
 start via cli with arguments: count of ticks, output, period
 
-filter for data.txt
+filter for data.txt✅
 
 average stats for days, weeks, months
 
